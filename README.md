@@ -1,7 +1,7 @@
 # ASUS-vivoBook-s14-EFI
 
 * CPU: AMD R7 5800H
-* GPU: 680M
+* GPU: 580M
 * OS:  MacOS 15.8.3
 * OC:  1.0.8
 * Disk:WDS480G2G0C-00AJM0 
